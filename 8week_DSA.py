@@ -1,23 +1,10 @@
-class Employee:
-    
-    company = "Google"
-    def __init__(self,first,last,pay):
-        self.first = first
-        self.last = last
-        self.pay = pay
-        self.email = first+ "."+last+"@company.com"
-        
-    def full_name(self):
-        return f'{self.first} {self.last}'
+import pandas as pd
 
-# emp_1 = Employee("John", "Mensah" , 6000)
+data = {
+    "income": [2000, 1200, 3500],
+    "debt": [300, 700, 500],
+    "repaid": ["Yes", "No", "Yes"],
+}
 
-
-class CSQ_Lib(Employee):
-    def __init__(self, first, last, pay):
-        Employee.__init__(self, first, last, pay)
-
-new_employ = CSQ_Lib("Kofi", "Bono", 900)
-print(new_employ.full_name())
-print(new_employ.email)
-
+customers = pd.DataFrame(data)
+print(customers)
