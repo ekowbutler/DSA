@@ -1,10 +1,11 @@
-import pandas as pd
+def insertion_sort(list_a):
+    for i in range(1, len(list_a)):
+        value_to_sort = list_a[i]
+        while i > 0 and list_a[i - 1] > value_to_sort:
+            list_a[i], list_a[i - 1] = list_a[i - 1], list_a[i]
+            i -= 1
+    return list_a
 
-data = {
-    "income": [2000, 1200, 3500],
-    "debt": [300, 700, 500],
-    "repaid": ["Yes", "No", "Yes"],
-}
 
-customers = pd.DataFrame(data)
-print(customers)
+arr = [7, 3, 6, 1, 9, 2, 5]
+print(insertion_sort(arr))
