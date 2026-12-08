@@ -1,11 +1,14 @@
-def insertion_sort(list_a):
-    for i in range(1, len(list_a)):
-        value_to_sort = list_a[i]
-        while i > 0 and list_a[i - 1] > value_to_sort:
-            list_a[i], list_a[i - 1] = list_a[i - 1], list_a[i]
-            i -= 1
-    return list_a
+#a software to calculate average temperature and the days that go beyond the average 
 
 
-arr = [7, 3, 6, 1, 9, 2, 5]
-print(insertion_sort(arr))
+def merge_sort(arr):
+    left_arr = arr[ :len(arr)//2]
+    right_arr = arr[len(arr)//2: ]
+    
+    return arr
+
+
+a = [4,1,7,8,5,2,9]
+
+print(merge_sort(a))
+
