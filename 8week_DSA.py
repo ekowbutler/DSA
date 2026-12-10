@@ -15,8 +15,8 @@ def merge_tow_arrays(a,b):
     sort_arr = []
     
     
-    while a[i] > len(a) and b[j] > len(b):
-        if a[i] > len_b[j]:
+    while a[i] < len(a) and b[j] < len(b):
+        if a[i] > b[j]:
             sort_arr.append(a[i])
             a[i] += 1
         else:
