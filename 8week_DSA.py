@@ -8,35 +8,25 @@
 # print(mid)
 
 def merge_tow_arrays(a,b):
-    sorted_arr = []
-    l_pointer = a[0]
-    r_pointer = b[0]
     
-    while l_pointer < r_pointer:
-        sorted_arr.append(l_pointer)
-        l_pointer += 1
-    sorted_arr.append(r_pointer)
-    r_pointer += 1
-    
-    while r_pointer < l_pointer:
-        sorted_arr.append(r_pointer)
-        r_pointer += 1
-    sorted_arr.append(l_pointer)
-    l_pointer += 1
-    
-    return sorted_arr
-    
-    # for i in range(len(a)):
-    #     print(a[i])
-        
-    # for i in range(len(b)):
-    #     print(b[i])
+    len_a = len(a)
+    len_b = len(b)
+    i=j=0
+    sort_arr = []
     
     
+    while a[i] > len(a) and b[j] > len(b):
+        if a[i] > len_b[j]:
+            sort_arr.append(a[i])
+            a[i] += 1
+        else:
+            sort_arr.append(b[j])
+            b[j] =+ 1
+    
+    return sort_arr
     
 if __name__ =='__main__' :
     
     a = [4,2,6,1]
     b = [3,9,5,8]
-    
-    merge_tow_arrays(a,b)
+print(merge_tow_arrays(a,b))
