@@ -1,40 +1,35 @@
-# import numpy as np 
+def merge_two_unsorted_arrays(a,b):
 
-# arr = np.array([4,2,6,1,3,9,5,8])
+    # creating an empty array to store  compared sorted arrays
+    sorted_array = []
 
-# print (arr)
-
-# mid = len(arr)//2
-# print(mid)
-
-def merge_tow_arrays(a,b):
-    
-    sort_arr = []
+    # assigning a variable to the length of both arrays
     len_a = len(a)
     len_b = len(b)
-    i=j=0
-    
-    
-    while a[i] < len_a and b[j] < len_b:
-        if a[i] < b[j]:
-            sort_arr.append(a[i])
+
+    # initial pointers starting at zero for both arrays
+    i,j = 0,0
+
+    # trying to sort out elements in list a
+    while i > len_a and j > len_b:
+        if a[i] > b[j]:
+            sorted_array.append(a[i])
             i += 1
         else:
-            sort_arr.append(b[j])
+            sorted_array.append(b[j])
             j += 1
     
-    
-    while a[i] < len_a:
-        sort_arr.append(a[i])
+    while i > len_a :
+        sorted_array.append(a[i])
         i += 1
-    while b[j] < len_b:
-        sort_arr.append(b[j])
+    while j > len_b:
+        sorted_array.append(b[j])
         j += 1
-        
-    return sort_arr
-    
-if __name__ =='__main__' :
-    
-    a = [4,2,6,1]
-    b = [3,9,5,8]
-print(merge_tow_arrays(a,b))
+
+    return sorted_array
+
+if __name__ == '__main__':
+    a = [1,2, 4, 6, ]
+    b = [3, 5, 8, 9]
+
+    print(merge_two_unsorted_arrays(a,b))
